@@ -262,6 +262,8 @@ html, body{overflow-x:clip}
 .tw-legenda{display:grid; grid-template-columns:1fr 110px 90px; gap:12px; margin:28px 0 0; font-size:11px; letter-spacing:.12em; text-transform:uppercase; color:var(--muted)}
 .tw-legenda span:nth-child(n+2){text-align:right}
 .tw-lista{display:grid; gap:0 64px}
+.tw-s2{margin-bottom:8px}
+@media (min-width:960px){ .tw-s2{max-width:calc(50% - 32px)} }
 @media (min-width:960px){ .tw-lista{grid-template-columns:1fr 1fr} .tw-legenda{display:none} }
 .tw-s{padding:16px 0; border-bottom:1px solid var(--line); break-inside:avoid}
 .tw-s h4{margin:0 0 6px; font-weight:500; font-size:16px; letter-spacing:0}
