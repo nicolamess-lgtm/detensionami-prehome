@@ -1,0 +1,39 @@
+# Detensionami · www.detensionami.it
+# Tutto il sito è aperto ai motori di ricerca e agli assistenti IA.
+# Le pagine riservate (catalogo, fonti di TIMELINE) hanno già il proprio noindex.
+
+User-agent: *
+Allow: /
+
+# Assistenti e motori IA: elencati per chiarezza, valgono le stesse regole
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+Sitemap: https://www.detensionami.it/sitemap.xml
