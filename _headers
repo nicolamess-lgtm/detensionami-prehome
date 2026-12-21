@@ -1,0 +1,11 @@
+# File per motori di ricerca e assistenti IA: tipo giusto e accenti leggibili
+/robots.txt
+  Content-Type: text/plain; charset=utf-8
+/llms.txt
+  Content-Type: text/plain; charset=utf-8
+/llms-full.txt
+  Content-Type: text/plain; charset=utf-8
+/index.md
+  Content-Type: text/markdown; charset=utf-8
+/sitemap.xml
+  Content-Type: application/xml; charset=utf-8

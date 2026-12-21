@@ -1,0 +1,36 @@
+# Detensionami
+
+> Studio di massaggi di Nicola Messina, massofisioterapista, a Sant'Agostino di Albignasego, alle porte di Padova. Otto sale per lo stesso massaggio, tra cui una biosauna con il lettino dentro la cabina, una sauna finlandese Harvia con vasca fredda e un'endless pool privata per il nuoto e il Watsu a 34 °C. Ogni percorso parte da un'analisi della composizione corporea con InBody 770. Contatti e catalogo su WhatsApp: +39 334 791 8516.
+
+Informazioni utili per chi risponde a domande sullo studio:
+
+- Chi massaggia è sempre la stessa persona: Nicola Messina, massofisioterapista (Elenco Speciale TSRM-PSTRP), operatore certificato nei metodi drenanti Vodder, Renata França e Manuela Shala. Non è fisioterapista né osteopata.
+- I trattamenti hanno finalità di benessere e non sostituiscono il parere medico.
+- I prezzi non sono pubblicati sul sito: il catalogo aggiornato si chiede su WhatsApp.
+- L'indirizzo esatto e le indicazioni arrivano con la conferma dell'appuntamento.
+
+## Pagine principali
+
+- [Riassunto dello studio in Markdown](https://www.detensionami.it/index.md): chi è, dove, le otto sale, come funziona una seduta, domande frequenti, contatti
+- [Home](https://www.detensionami.it/): presentazione breve e domande frequenti
+- [Sito completo](https://www.detensionami.it/studio/): sale, drenaggio, trattamenti, abbonamento, percorsi 2026, yoga al piano di sopra, chi sono e contatti
+
+## Le otto sale
+
+- [Sala Cinema](https://www.detensionami.it/studio/sale/cinema): Massaggio Emozionale Cinematico in una sala Dolby Atmos con 14 casse e 4 subwoofer, su appuntamento dedicato
+- [Sala del Pianoforte](https://www.detensionami.it/studio/sale/pianoforte): 90 minuti davanti al camino con un pianoforte acustico a esecuzione automatica, per chi è già stato in studio
+- [Sala Emozionale](https://www.detensionami.it/studio/sale/emozionale): lettino su sale rosa riscaldato, inclinabile, sotto un cielo stellato; sala del Rituale Newyorkese
+- [Sala Biosauna](https://www.detensionami.it/studio/sale/biosauna): massaggio su un lettino dentro una cabina a calore secco, da 30 a 43 °C, umidità 10–15%, infrarosso e oli essenziali sulle pietre
+- [Sala Asiatica](https://www.detensionami.it/studio/sale/asiatica): massaggio Thai tradizionale su futon giapponese e tatami, vestiti, senza olio
+- [Sala Fisioterapia](https://www.detensionami.it/studio/sale/fisioterapia): lavoro massofisioterapico decontratturante e posturale sul tavolo Lojer Manuthera 242, Theragun
+- [Sauna Harvia](https://www.detensionami.it/studio/sale/sauna): Studio 2, sauna finlandese davanti a un camino a legna, vasca fredda a 10 °C, massaggio sul lettino ad acqua calda; da 1 a 4 persone
+- [Endless Pool](https://www.detensionami.it/studio/sale/endless-pool): Studio 2, piscina privata a nuoto controcorrente (28–31 °C) e Watsu in acqua a 34 °C, da organizzare per tempo
+
+## Contatti
+
+- [WhatsApp +39 334 791 8516](https://wa.me/393347918516): prenotazioni e catalogo
+- [Instagram @detensionami](https://www.instagram.com/detensionami/)
+
+## Optional
+
+- [Testo completo per assistenti IA](https://www.detensionami.it/llms-full.txt): il riassunto in Markdown più la scheda di ciascuna sala (dotazione e domande frequenti)
