@@ -28,6 +28,9 @@
 // stessa pagina delle altre. Senza la lettera (SQL non ancora incollato) le
 // parti data-solo si tolgono e restano le altre. Con ?edit si vede tutto.
 //
+// Le novità a tempo: data-fino="2027-01-06" resta fino a quel giorno compreso
+// (ora italiana), poi il pezzo si toglie da solo. Con ?edit si vede sempre.
+//
 // L'editor (/catalogo/?edit, catalogo/edit.js) non ha un codice: passa con la
 // password dell'editor (EDIT_PASSWORD, la stessa di /api/save), chiesta dal
 // browser una volta (autenticazione HTTP Basic, nome qualsiasi). Il browser la
@@ -85,6 +88,11 @@ export function prezzoPer(chiave, p) {
 export function perVersione(elenco, lettera) {
   const l = String(lettera || '').trim().toUpperCase();
   return !!l && String(elenco || '').toUpperCase().split(/[\s,]+/).includes(l);
+}
+
+// data-fino: passato l'ultimo giorno (AAAA-MM-GG, compreso, ora italiana)?
+export function scaduto(fino, adesso = new Date()) {
+  return /^\d{4}-\d{2}-\d{2}$/.test(fino || '') && adesso.toLocaleDateString('sv-SE', { timeZone: 'Europe/Rome' }) > fino;
 }
 
 function chiediPassword() {
@@ -161,7 +169,8 @@ export async function onRequest({ request, next, env }) {
   if (typeof HTMLRewriter === 'undefined' || !/text\/html/i.test(pagina.headers.get('Content-Type') || '')) return pagina;
   const riscrivi = new HTMLRewriter()
     .on('[data-solo]', { element(el) { if (!perVersione(el.getAttribute('data-solo'), lettera)) el.remove(); } })
-    .on('[data-tranne]', { element(el) { if (perVersione(el.getAttribute('data-tranne'), lettera)) el.remove(); } });
+    .on('[data-tranne]', { element(el) { if (perVersione(el.getAttribute('data-tranne'), lettera)) el.remove(); } })
+    .on('[data-fino]', { element(el) { if (scaduto(el.getAttribute('data-fino'))) el.remove(); } });
   if (prezzi) riscrivi.on('[data-prezzo]', {
     element(el) {
       const v = prezzoPer(el.getAttribute('data-prezzo'), prezzi);
